@@ -1,7 +1,5 @@
 # Taster mit eingebauter LED
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Taster getestet.
-
 Solange du den Taster drückst, leuchtet die eingebaute LED des Arduino.
 
 - schließe den Taster an Pin D2 auf dem Grove Shield an

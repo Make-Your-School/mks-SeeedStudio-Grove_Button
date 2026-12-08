@@ -4,7 +4,7 @@
 // Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 2;
 // Pause zwischen zwei Abfragen (in Millisekunden)
-const int wartezeit = 500;
+const int wartezeit = 50;
 
 void setup() {
     delay(500);
@@ -23,7 +23,8 @@ void setup() {
 }
 
 void loop() {
-    Serial.print("Taster: ");
+    // Name:Wert ohne Leerzeichen - so versteht es auch der Serielle Plotter
+    Serial.print("Taster:");
     // lese den Pin: 1 (HIGH, gedrückt) oder 0 (LOW, nicht gedrückt)
     Serial.println(digitalRead(tasterPin));
     delay(wartezeit);
