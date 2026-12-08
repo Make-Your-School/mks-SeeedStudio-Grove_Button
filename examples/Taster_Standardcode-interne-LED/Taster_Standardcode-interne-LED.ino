@@ -1,3 +1,6 @@
+// Beispiel um mit einem Taster die eingebaute LED zu schalten.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Der digitale Pin des Tasters
 const int pinTaster = 2;
 // Der Pin der eingebauten LED des Arduinos
