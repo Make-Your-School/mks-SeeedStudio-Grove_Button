@@ -28,7 +28,7 @@ difficulty: 'recommend'
 
 Taster oder auch Knöpfe sind eine sehr einfache Eingabemöglichkeit für Elektronik-Projekte und funktionieren ähnlich wie man es zuhause von Knöpfen von der Waschmaschine oder dem Geschirrspüler kennt. Dahinter verbirgt sich nichts Kompliziertes: Der Taster stellt eine elektrische Verbindung her, Strom fließt und der Computer (Arduino in unserem Fall) merkt, dass etwas passiert ist.
 
-Im Gegensatz zu dem anderen [Taster](/part/mks-generic-Taster/), ist dieser bereits auf einer kleinen Platine vormontiert und lässt sich dadurch mit Standard-Grove-Verbindungskabeln und direkt mithilfe des Grove Shields an einen Arduino oder Raspberry Pi anschließen. Sehr praktisch :) Das Modul muss hierfür an einen digitalen Pin angeschlossen werden.
+Im Gegensatz zu dem anderen [Taster](/part/mks-generic-Taster/), ist dieser bereits auf einer kleinen Platine vormontiert und lässt sich dadurch mit Standard-Grove-Verbindungskabeln und direkt mithilfe des [Grove Shields](/part/mks-SeeedStudio-Grove_Base_Shield_V2/) an einen Arduino oder [Raspberry Pi](/part/mks-Raspberry_Pi-4B/) anschließen. Sehr praktisch :) Das Modul muss hierfür an einen digitalen Pin angeschlossen werden.
 
 ## Video
 
