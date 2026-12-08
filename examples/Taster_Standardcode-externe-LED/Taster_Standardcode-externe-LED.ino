@@ -16,7 +16,7 @@ void setup() {
     // Wir sagen dem Arduino, dass die LED ein Output ist
     pinMode(pinLed, OUTPUT);
 
-    Serial.begin(9600);
+    Serial.begin(115200);
 }
 
 

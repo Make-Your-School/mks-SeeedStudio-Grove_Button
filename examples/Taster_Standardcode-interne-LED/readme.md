@@ -9,5 +9,5 @@ Solange du den Taster drückst, leuchtet die eingebaute LED des Arduino.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - `1` = gedrückt, `0` = nicht gedrückt
