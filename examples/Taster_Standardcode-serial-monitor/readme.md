@@ -1,5 +1,7 @@
 # Taster im Seriellen Monitor
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Taster getestet.
+
 Der Zustand des Tasters wird im Seriellen Monitor angezeigt.
 
 - schließe einen Taster an Pin D2 auf dem Grove Shield an
@@ -10,4 +12,4 @@ Der Zustand des Tasters wird im Seriellen Monitor angezeigt.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `1` = gedrückt, `0` = nicht gedrückt
+- `Taster: 1` = gedrückt, `Taster: 0` = nicht gedrückt

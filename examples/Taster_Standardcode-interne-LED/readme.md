@@ -1,5 +1,7 @@
 # Taster mit eingebauter LED
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Taster getestet.
+
 Solange du den Taster drückst, leuchtet die eingebaute LED des Arduino.
 
 - schließe den Taster an Pin D2 auf dem Grove Shield an
@@ -10,4 +12,4 @@ Solange du den Taster drückst, leuchtet die eingebaute LED des Arduino.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `1` = gedrückt, `0` = nicht gedrückt
+- bei jeder Änderung erscheint `Taster gedrückt` oder `Taster losgelassen`
