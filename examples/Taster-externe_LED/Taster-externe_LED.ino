@@ -1,10 +1,10 @@
-// Beispiel um mit einem Taster die eingebaute LED zu schalten.
+// Beispiel um mit einem Taster eine externe LED zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
 
 // Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 2;
-// die eingebaute LED des Arduino
-const int ledPin = LED_BUILTIN;
+// Pin, an dem die LED angeschlossen ist
+const int ledPin = 3;
 
 // war der Taster beim letzten Mal gedrückt?
 bool warGedrueckt = false;
@@ -19,7 +19,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Taster_Standardcode-interne-LED.ino");
+    Serial.println("Taster-externe_LED.ino");
 
     // der Taster ist ein Eingang, die LED ein Ausgang
     pinMode(tasterPin, INPUT);

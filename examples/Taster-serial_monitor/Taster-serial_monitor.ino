@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Taster_Standardcode-serial-monitor.ino");
+    Serial.println("Taster-serial_monitor.ino");
 
     // der Taster ist ein Eingang
     pinMode(tasterPin, INPUT);
