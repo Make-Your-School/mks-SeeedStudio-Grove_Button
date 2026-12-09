@@ -1,5 +1,6 @@
 // Beispiel um mit einem Taster die eingebaute LED zu schalten.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Button
 
 // Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 2;

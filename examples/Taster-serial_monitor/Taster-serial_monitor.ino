@@ -1,5 +1,6 @@
 // Beispiel um den Zustand eines Tasters anzuzeigen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Button
 
 // Pin, an dem der Taster angeschlossen ist
 const int tasterPin = 2;
